@@ -1,0 +1,125 @@
+﻿[
+    {
+        "Name":  "$RECYCLE.BIN",
+        "FullName":  "D:\\$RECYCLE.BIN",
+        "Type":  "Directory",
+        "Bytes":  129,
+        "FileCount":  1,
+        "DirectoryCount":  4,
+        "TopExtensions":  {
+                              "Extension":  ".ini",
+                              "Count":  1
+                          },
+        "LastWriteTime":  "\/Date(1758959806012)\/"
+    },
+    {
+        "Name":  "Active",
+        "FullName":  "D:\\Active",
+        "Type":  "Directory",
+        "Bytes":  184561462416,
+        "FileCount":  215581,
+        "DirectoryCount":  40987,
+        "TopExtensions":  [
+                              {
+                                  "Extension":  ".jpg",
+                                  "Count":  48638
+                              },
+                              {
+                                  "Extension":  ".py",
+                                  "Count":  37482
+                              },
+                              {
+                                  "Extension":  ".pyc",
+                                  "Count":  35484
+                              },
+                              {
+                                  "Extension":  "[no extension]",
+                                  "Count":  22540
+                              },
+                              {
+                                  "Extension":  ".po",
+                                  "Count":  15181
+                              },
+                              {
+                                  "Extension":  ".mo",
+                                  "Count":  15181
+                              },
+                              {
+                                  "Extension":  ".dat",
+                                  "Count":  4301
+                              },
+                              {
+                                  "Extension":  ".txt",
+                                  "Count":  4268
+                              }
+                          ],
+        "LastWriteTime":  "\/Date(1772966612081)\/"
+    },
+    {
+        "Name":  "Archive",
+        "FullName":  "D:\\Archive",
+        "Type":  "Directory",
+        "Bytes":  643140771281,
+        "FileCount":  50944,
+        "DirectoryCount":  1142,
+        "TopExtensions":  [
+                              {
+                                  "Extension":  ".jpg",
+                                  "Count":  21920
+                              },
+                              {
+                                  "Extension":  ".txt",
+                                  "Count":  21263
+                              },
+                              {
+                                  "Extension":  ".png",
+                                  "Count":  3778
+                              },
+                              {
+                                  "Extension":  ".mp3",
+                                  "Count":  972
+                              },
+                              {
+                                  "Extension":  ".flac",
+                                  "Count":  538
+                              },
+                              {
+                                  "Extension":  ".zip",
+                                  "Count":  454
+                              },
+                              {
+                                  "Extension":  ".mp4",
+                                  "Count":  259
+                              },
+                              {
+                                  "Extension":  ".rar",
+                                  "Count":  137
+                              }
+                          ],
+        "LastWriteTime":  "\/Date(1772966612152)\/"
+    },
+    {
+        "Name":  "msdownld.tmp",
+        "FullName":  "D:\\msdownld.tmp",
+        "Type":  "Directory",
+        "Bytes":  0,
+        "FileCount":  0,
+        "DirectoryCount":  0,
+        "TopExtensions":  {
+
+                          },
+        "LastWriteTime":  "\/Date(1647127488746)\/"
+    },
+    {
+        "Name":  "System Volume Information",
+        "FullName":  "D:\\System Volume Information",
+        "Type":  "Directory",
+        "Bytes":  0,
+        "FileCount":  0,
+        "DirectoryCount":  0,
+        "TopExtensions":  {
+
+                          },
+        "LastWriteTime":  "\/Date(1752985007765)\/"
+    }
+]

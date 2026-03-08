@@ -1,0 +1,243 @@
+﻿D Drive migration dry-run
+Generated: 2026-03-08 19:44:26 +09:00
+
+Name: Video Archive
+Source: D:\Video Archive
+Destination: D:\Archive\Media\Video
+MoveType: split
+Risk: medium
+Size: 465.37 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Large archive should be subdivided into concerts, TV, rips, and legacy.
+
+Name: Music.Spotify
+Source: D:\Music.Spotify
+Destination: D:\Archive\Media\Music
+MoveType: split
+Risk: high
+Size: 94.35 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Folder mixes music, images, downloads, and videos; requires content split.
+
+Name: PSP
+Source: D:\PSP
+Destination: D:\Archive\Games\PSP
+MoveType: direct
+Risk: low
+Size: 37.55 GB
+Destination parent exists: True
+Destination collision: True
+Reason: PSP collection is cold-storage game content.
+
+Name: download
+Source: D:\download
+Destination: D:\Active\Inbox\Downloads
+MoveType: direct
+Risk: low
+Size: 37.02 GB
+Destination parent exists: True
+Destination collision: True
+Reason: General intake folder should become the active inbox.
+
+Name: VideoByte
+Source: D:\VideoByte
+Destination: D:\Active\Apps\VideoByte
+MoveType: split
+Risk: medium
+Size: 24.21 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Tool output may need separation between retained exports and app output.
+
+Name: Music
+Source: D:\Music
+Destination: D:\Active\Media\Music
+MoveType: direct
+Risk: medium
+Size: 24.00 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Curated music library is active media.
+
+Name: Books
+Source: D:\Books
+Destination: D:\Archive\Reading\Books
+MoveType: direct
+Risk: low
+Size: 23.61 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Books are mostly archival/reference content.
+
+Name: Games
+Source: D:\Games
+Destination: D:\Archive\Games\PC
+MoveType: split
+Risk: medium
+Size: 15.16 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Games should be split between active-current and archived PC images.
+
+Name: comics
+Source: D:\comics
+Destination: D:\Archive\Reading\Comics
+MoveType: direct
+Risk: low
+Size: 12.85 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Comics are mostly archival/reference content.
+
+Name: StreamGaGa
+Source: D:\StreamGaGa
+Destination: D:\Active\Apps\StreamGaGa
+MoveType: direct
+Risk: low
+Size: 8.42 GB
+Destination parent exists: True
+Destination collision: True
+Reason: App-managed files belong under Active\\Apps.
+
+Name: tv
+Source: D:\tv
+Destination: D:\Archive\Media\Video\TV
+MoveType: direct
+Risk: low
+Size: 8.09 GB
+Destination parent exists: True
+Destination collision: True
+Reason: TV library is stable archive media.
+
+Name: NDS
+Source: D:\NDS
+Destination: D:\Archive\Games\NDS
+MoveType: direct
+Risk: low
+Size: 6.97 GB
+Destination parent exists: True
+Destination collision: True
+Reason: NDS collection is cold-storage game content.
+
+Name: pic
+Source: D:\pic
+Destination: D:\Active\Media\Pictures
+MoveType: direct
+Risk: low
+Size: 4.93 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Picture library should be in active media.
+
+Name: Dev
+Source: D:\Dev
+Destination: D:\Active\Work\Dev
+MoveType: direct
+Risk: low
+Size: 2.60 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Development work is active-use content.
+
+Name: flv
+Source: D:\flv
+Destination: D:\Archive\Media\FLV-Legacy
+MoveType: direct
+Risk: low
+Size: 1.90 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Legacy FLV media belongs in archival video storage.
+
+Name: GoogleDrive
+Source: D:\GoogleDrive
+Destination: D:\Active\Work\Cloud\GoogleDrive
+MoveType: direct
+Risk: low
+Size: 1.38 GB
+Destination parent exists: True
+Destination collision: True
+Reason: Cloud-synced working files belong in active work storage.
+
+Name: StreamFab
+Source: D:\StreamFab
+Destination: D:\Active\Apps\StreamFab
+MoveType: direct
+Risk: low
+Size: 1.02 GB
+Destination parent exists: True
+Destination collision: True
+Reason: App-managed files belong under Active\\Apps.
+
+Name: Tool
+Source: D:\Tool
+Destination: D:\Active\Apps\Tools
+MoveType: direct
+Risk: low
+Size: 569.11 MB
+Destination parent exists: True
+Destination collision: True
+Reason: Utilities belong in the apps/tools area.
+
+Name: retroarch
+Source: D:\retroarch
+Destination: D:\Archive\Games\Retroarch
+MoveType: direct
+Risk: low
+Size: 449.33 MB
+Destination parent exists: True
+Destination collision: True
+Reason: Retro emulator assets are long-term cold-storage content.
+
+Name: My Document
+Source: D:\My Document
+Destination: D:\Active\Work\Documents
+MoveType: direct
+Risk: low
+Size: 406.30 MB
+Destination parent exists: True
+Destination collision: True
+Reason: Personal documents should live in active work/documents.
+
+Name: 3DS
+Source: D:\3DS
+Destination: D:\Archive\Games\3DS
+MoveType: direct
+Risk: low
+Size: 18.79 MB
+Destination parent exists: True
+Destination collision: True
+Reason: 3DS content is cold-storage game content.
+
+Name: Amazon music
+Source: D:\Amazon music
+Destination: D:\Archive\Media\Music\Amazon
+MoveType: review
+Risk: low
+Size: 6.42 MB
+Destination parent exists: True
+Destination collision: True
+Reason: Small folder likely tied to old music app data; verify before moving.
+
+Name: VideoByte Temp
+Source: D:\VideoByte Temp
+Destination: D:\Active\Apps\VideoByte\Temp
+MoveType: direct
+Risk: low
+Size: 112.92 KB
+Destination parent exists: True
+Destination collision: True
+Reason: Temporary tool output belongs under app temp storage.
+
+Name: Video
+Source: D:\Video
+Destination: D:\Archive\Media\Video\Legacy
+MoveType: review
+Risk: low
+Size: 0 B
+Destination parent exists: True
+Destination collision: True
+Reason: Folder is currently empty/unclear and should be validated before placement.
+

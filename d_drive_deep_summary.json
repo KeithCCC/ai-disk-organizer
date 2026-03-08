@@ -1,0 +1,204 @@
+﻿[
+    {
+        "Name":  "Archive",
+        "FullName":  "D:\\Archive",
+        "Bytes":  643140771281,
+        "TopSubdirs":  [
+                           {
+                               "Name":  "Media",
+                               "Bytes":  539418599023,
+                               "FileCount":  2735
+                           },
+                           {
+                               "Name":  "Games",
+                               "Bytes":  64567539406,
+                               "FileCount":  1389
+                           },
+                           {
+                               "Name":  "Reading",
+                               "Bytes":  39154002188,
+                               "FileCount":  46815
+                           },
+                           {
+                               "Name":  "Documents",
+                               "Bytes":  630664,
+                               "FileCount":  5
+                           },
+                           {
+                               "Name":  "AppData",
+                               "Bytes":  0,
+                               "FileCount":  0
+                           }
+                       ],
+        "LargestFiles":  [
+                             {
+                                 "FullName":  "D:\\Archive\\Media\\Video\\Concerts\\Video Archive\\BAND-MAID WORLD DOMINATION TOUR 【進化】at LINE CUBE SHIBUYA(渋谷公会堂) (2020.04.29)\\BDMV\\STREAM\\00000.m2ts",
+                                 "Length":  19817527296,
+                                 "Extension":  ".m2ts"
+                             },
+                             {
+                                 "FullName":  "D:\\Archive\\Media\\Video\\Concerts\\Video Archive\\BAND-MAID – WORLD DOMINATION (2018214)\\CRCPA_40545.iso",
+                                 "Length":  18261344256,
+                                 "Extension":  ".iso"
+                             },
+                             {
+                                 "FullName":  "D:\\Archive\\Media\\Video\\Concerts\\Video Archive\\ずっと真夜中でいいのに。- ぐされ 付属BD (2021.02.10)\\BDMV\\STREAM\\00003.m2ts",
+                                 "Length":  16618174464,
+                                 "Extension":  ".m2ts"
+                             },
+                             {
+                                 "FullName":  "D:\\Archive\\Media\\Video\\Concerts\\Video Archive\\BAND-MAID SUMMER SONINC 22 EDIT.mp4",
+                                 "Length":  14323364180,
+                                 "Extension":  ".mp4"
+                             },
+                             {
+                                 "FullName":  "D:\\Archive\\Media\\Video\\Concerts\\Video Archive\\Bandmaid TGT BR.mp4",
+                                 "Length":  13067541638,
+                                 "Extension":  ".mp4"
+                             },
+                             {
+                                 "FullName":  "D:\\Archive\\Media\\Video\\Concerts\\Video Archive\\Ryan Mear\\BAND-MAID LCS FINAL .mp4",
+                                 "Length":  12800105158,
+                                 "Extension":  ".mp4"
+                             },
+                             {
+                                 "FullName":  "D:\\Archive\\Media\\Video\\Concerts\\Video Archive\\Bandmaid Acoustic\\BAND-MAID ONLINE ACOUSTIC _ ZAIKO LIVE - Google Chrome 2022-03-22 18-57-07.mp4",
+                                 "Length":  12342150614,
+                                 "Extension":  ".mp4"
+                             },
+                             {
+                                 "FullName":  "D:\\Archive\\Media\\Video\\Concerts\\Video Archive\\Bandmaid Acoustic\\BAND-MAID ONLINE ACOUSTIC _ ZAIKO LIVE - Google Chrome 2022-03-22 20-19-21.mp4",
+                                 "Length":  12091246455,
+                                 "Extension":  ".mp4"
+                             }
+                         ]
+    },
+    {
+        "Name":  "Active",
+        "FullName":  "D:\\Active",
+        "Bytes":  184561462416,
+        "TopSubdirs":  [
+                           {
+                               "Name":  "Inbox",
+                               "Bytes":  138059798154,
+                               "FileCount":  52140
+                           },
+                           {
+                               "Name":  "Media",
+                               "Bytes":  31063806428,
+                               "FileCount":  7657
+                           },
+                           {
+                               "Name":  "Apps",
+                               "Bytes":  10732890990,
+                               "FileCount":  5278
+                           },
+                           {
+                               "Name":  "Work",
+                               "Bytes":  4704966844,
+                               "FileCount":  150506
+                           },
+                           {
+                               "Name":  "Games",
+                               "Bytes":  0,
+                               "FileCount":  0
+                           }
+                       ],
+        "LargestFiles":  [
+                             {
+                                 "FullName":  "D:\\Active\\Inbox\\To-Sort\\Video Archive Downloads\\Downloads\\ずっと真夜中でいいのに。 ZUTOMAYO FACTORY「鷹は飢えても踊り忘れず」_(WOWOWライブ 2022.06.26).ts",
+                                 "Length":  15415485444,
+                                 "Extension":  ".ts"
+                             },
+                             {
+                                 "FullName":  "D:\\Active\\Inbox\\To-Sort\\Music.Spotify Downloads\\Kishidakyodan Downloads\\DLRAW.NET-Youjo Senki vol 01-24.rar",
+                                 "Length":  7913093505,
+                                 "Extension":  ".rar"
+                             },
+                             {
+                                 "FullName":  "D:\\Active\\Inbox\\To-Sort\\Video Archive Downloads\\Downloads\\DLRAW.NET-Overlord vol 01-17.rar",
+                                 "Length":  4244488889,
+                                 "Extension":  ".rar"
+                             },
+                             {
+                                 "FullName":  "D:\\Active\\Inbox\\To-Sort\\Music.Spotify Downloads\\Kishidakyodan Downloads\\BAND-MAID ONLINE ACOUSTIC ZAIKO LIVE Dec 25, 2021 [1080p] [FLAC] [ENG]\\BAND-MAID ONLINE ACOUSTIC ZAIKO LIVE Dec 25, 2021 [1080p] [FLAC] [ENG].mkv",
+                                 "Length":  3608942911,
+                                 "Extension":  ".mkv"
+                             },
+                             {
+                                 "FullName":  "D:\\Active\\Inbox\\To-Sort\\Music.Spotify Downloads\\Kishidakyodan Downloads\\BAND-MAID ONLINE ACOUSTIC ZAIKO LIVE Dec 25, 2021 [1080p] [FLAC] [ENG]\\Commentary version - BAND-MAID ONLINE ACOUSTIC ZAIKO LIVE Dec 25, 2021 [1080p] [ENG].mkv",
+                                 "Length":  2709251354,
+                                 "Extension":  ".mkv"
+                             },
+                             {
+                                 "FullName":  "D:\\Active\\Inbox\\To-Sort\\Music.Spotify Downloads\\Kishidakyodan Downloads\\BAND-MAID WORLD DOMINATION TOUR 【進化】at LINE CUBE SHIBUYA(渋谷公会堂) (2020.04.29)\\00000.mp4",
+                                 "Length":  2523082056,
+                                 "Extension":  ".mp4"
+                             },
+                             {
+                                 "FullName":  "D:\\Active\\Inbox\\To-Sort\\Music.Spotify Downloads\\Kishidakyodan Downloads\\チェンソーマン 第01-11巻 [Chensoman vol 01-11].zip",
+                                 "Length":  2503187705,
+                                 "Extension":  ".zip"
+                             },
+                             {
+                                 "FullName":  "D:\\Active\\Inbox\\Downloads\\download\\(一般コミック) [八木教広] CLAYMORE -クレイモア- 第01-27巻.zip",
+                                 "Length":  1957516586,
+                                 "Extension":  ".zip"
+                             }
+                         ]
+    },
+    {
+        "Name":  "$RECYCLE.BIN",
+        "FullName":  "D:\\$RECYCLE.BIN",
+        "Bytes":  129,
+        "TopSubdirs":  [
+                           {
+                               "Name":  "S-1-5-21-3905283544-3107854103-3588815912-1002",
+                               "Bytes":  129,
+                               "FileCount":  1
+                           },
+                           {
+                               "Name":  "S-1-5-21-678408000-1550107870-289986718-1003",
+                               "Bytes":  0,
+                               "FileCount":  0
+                           },
+                           {
+                               "Name":  "S-1-5-21-1508943906-3556468686-696500942-1001",
+                               "Bytes":  0,
+                               "FileCount":  0
+                           },
+                           {
+                               "Name":  "S-1-5-21-3553796356-3368497793-937707211-1001",
+                               "Bytes":  0,
+                               "FileCount":  0
+                           }
+                       ],
+        "LargestFiles":  {
+                             "FullName":  "D:\\$RECYCLE.BIN\\S-1-5-21-3905283544-3107854103-3588815912-1002\\desktop.ini",
+                             "Length":  129,
+                             "Extension":  ".ini"
+                         }
+    },
+    {
+        "Name":  "System Volume Information",
+        "FullName":  "D:\\System Volume Information",
+        "Bytes":  0,
+        "TopSubdirs":  {
+
+                       },
+        "LargestFiles":  {
+
+                         }
+    },
+    {
+        "Name":  "msdownld.tmp",
+        "FullName":  "D:\\msdownld.tmp",
+        "Bytes":  0,
+        "TopSubdirs":  {
+
+                       },
+        "LargestFiles":  {
+
+                         }
+    }
+]

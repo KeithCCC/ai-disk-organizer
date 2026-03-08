@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D Drive Organization Options</title>
+  <style>
+    :root {
+      --bg: #f3efe7;
+      --panel: rgba(255, 250, 242, 0.92);
+      --ink: #1d1b18;
+      --muted: #665f55;
+      --line: #d9cebf;
+      --accent: #a44c2f;
+      --accent-soft: #ddb87a;
+      --good: #2f6b46;
+      --bad: #8a3b32;
+      --shadow: 0 20px 54px rgba(66, 47, 29, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top left, rgba(221,184,122,0.3), transparent 26%),
+        radial-gradient(circle at top right, rgba(164,76,47,0.12), transparent 28%),
+        linear-gradient(180deg, #f8f3ec 0%, var(--bg) 100%);
+    }
+    .wrap {
+      width: min(1200px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 40px;
+    }
+    .hero, .panel, .option {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+    }
+    .hero {
+      padding: 28px;
+      margin-bottom: 18px;
+    }
+    .eyebrow, .label {
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    h1, h2, h3, p, pre { margin-top: 0; }
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 4.2rem);
+      line-height: 0.95;
+      margin: 10px 0 14px;
+      letter-spacing: -0.04em;
+    }
+    .subtitle {
+      max-width: 75ch;
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+    .hero-grid, .option-grid, .pros-cons, .recommend-grid {
+      display: grid;
+      gap: 16px;
+    }
+    .hero-grid {
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      margin-top: 22px;
+    }
+    .stat {
+      padding: 16px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.55);
+      border: 1px solid var(--line);
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.7rem;
+      margin-top: 6px;
+    }
+    .panel {
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+    .option-grid {
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .option {
+      padding: 22px;
+    }
+    .option h3 {
+      font-size: 1.45rem;
+      margin-bottom: 8px;
+    }
+    .summary {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .tree {
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: #201b18;
+      color: #fff7ef;
+      font-family: "Cascadia Code", Consolas, monospace;
+      font-size: 0.9rem;
+      overflow-x: auto;
+      white-space: pre;
+    }
+    .pros-cons {
+      grid-template-columns: 1fr 1fr;
+      margin-top: 16px;
+    }
+    .list-box {
+      padding: 14px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.55);
+      border: 1px solid var(--line);
+    }
+    .list-box h4 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+    }
+    .list-box.good h4 { color: var(--good); }
+    .list-box.bad h4 { color: var(--bad); }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      line-height: 1.55;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 14px;
+    }
+    .badge {
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.62);
+      font-size: 0.88rem;
+    }
+    .recommend-grid {
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: start;
+    }
+    .recommend-callout {
+      padding: 18px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, rgba(164,76,47,0.12), rgba(221,184,122,0.18));
+      border: 1px solid rgba(164,76,47,0.2);
+    }
+    .footer {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 14px;
+    }
+    @media (max-width: 820px) {
+      .pros-cons, .recommend-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">D Drive Strategy Review</div>
+      <h1>Folder organization options for <code>D:\</code></h1>
+      <p class="subtitle">Three different ways to organize the drive, plus a merged recommendation that fits the actual storage pattern: a very large media archive, a mixed download area, several game collections, and some app-generated folders.</p>
+      <div class="hero-grid">
+        <div class="stat">
+          <div class="label">Main problem</div>
+          <strong>Mixed purpose roots</strong>
+        </div>
+        <div class="stat">
+          <div class="label">Largest risk</div>
+          <strong>Low discoverability</strong>
+        </div>
+        <div class="stat">
+          <div class="label">Largest win</div>
+          <strong>Separate archive vs active</strong>
+        </div>
+        <div class="stat">
+          <div class="label">Best fit</div>
+          <strong>Hybrid structure</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Quick comparison</h2>
+      <div class="option-grid">
+        <div class="list-box">
+          <h4>Chronological</h4>
+          <ul>
+            <li>Best when content ages naturally: downloads, TV, videos, photos.</li>
+            <li>Weak when you want to find items by topic or media type first.</li>
+          </ul>
+        </div>
+        <div class="list-box">
+          <h4>Usage-based</h4>
+          <ul>
+            <li>Best when optimizing hot vs cold storage and cleanup.</li>
+            <li>Weak when people forget where categories live over time.</li>
+          </ul>
+        </div>
+        <div class="list-box">
+          <h4>Discoverability-first</h4>
+          <ul>
+            <li>Best for human navigation and long-term clarity.</li>
+            <li>Weak if you ignore lifecycle and active/archive boundaries.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="option-grid">
+      <article class="option">
+        <div class="eyebrow">Option 1</div>
+        <h3>Organize by chronological order</h3>
+        <p class="summary">Group content primarily by year and month, then by type or title underneath. This works best for downloads, recordings, photos, and archived media.</p>
+        <div class="badge-row">
+          <div class="badge">Strong for history</div>
+          <div class="badge">Good for archives</div>
+          <div class="badge">Medium cleanup value</div>
+        </div>
+        <div class="tree">D:\
+  Downloads\
+    2026\
+      2026-03\
+      2026-02\
+  Video Archive\
+    2025\
+      Concerts\
+      TV\
+    2024\
+    2023\
+  Pictures\
+    2025\
+    2024\
+  Books\
+    2023 imports\
+    2022 imports\</div>
+        <div class="pros-cons">
+          <div class="list-box good">
+            <h4>Pros</h4>
+            <ul>
+              <li>Easy to understand what is newest versus oldest.</li>
+              <li>Very useful for cleanup of stale downloads and old media.</li>
+              <li>Makes retention rules straightforward.</li>
+              <li>Good fit for `download`, `Video Archive`, `tv`, and `pic`.</li>
+            </ul>
+          </div>
+          <div class="list-box bad">
+            <h4>Cons</h4>
+            <ul>
+              <li>Harder to find content when you remember artist, series, or topic but not date.</li>
+              <li>Weak for games, books, and music libraries where date is not the main lookup key.</li>
+              <li>Can create duplicate category trees across many years.</li>
+              <li>Does not naturally separate active content from cold storage.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="option">
+        <div class="eyebrow">Option 2</div>
+        <h3>Organize by usage</h3>
+        <p class="summary">Separate folders by how often they are accessed: active, archive, cold storage, inbox, and system/tool output. This is the strongest model for optimizing space and keeping daily-use areas small.</p>
+        <div class="badge-row">
+          <div class="badge">Strong for optimization</div>
+          <div class="badge">Strong for cleanup</div>
+          <div class="badge">Medium discoverability</div>
+        </div>
+        <div class="tree">D:\
+  Active\
+    Dev\
+    Music\
+    Current Video\
+  Inbox\
+    Downloads\
+    To Sort\
+  Archive\
+    Books\
+    Comics\
+    Video\
+  ColdStorage\
+    PSP\
+    NDS\
+    Games\
+  SystemApps\
+    StreamFab\
+    StreamGaGa\
+    VideoByte\
+    Tools\</div>
+        <div class="pros-cons">
+          <div class="list-box good">
+            <h4>Pros</h4>
+            <ul>
+              <li>Best model for reclaiming space and reducing top-level clutter.</li>
+              <li>Immediately clarifies what is active, staged, archived, or rarely used.</li>
+              <li>Excellent fit for your large game collections and mixed download areas.</li>
+              <li>Makes backup and future storage tiering easier.</li>
+            </ul>
+          </div>
+          <div class="list-box bad">
+            <h4>Cons</h4>
+            <ul>
+              <li>Requires judgment calls about what counts as active versus archive.</li>
+              <li>Less intuitive if someone expects content grouped only by media type.</li>
+              <li>Can hide subject relationships if categories are too broad.</li>
+              <li>Needs periodic review to stay accurate.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="option">
+        <div class="eyebrow">Option 3</div>
+        <h3>Organize by discoverability</h3>
+        <p class="summary">Group folders by clear human meaning first: Music, Video, Books, Comics, Games, Pictures, Tools, Documents. Use simple names and eliminate ambiguous roots.</p>
+        <div class="badge-row">
+          <div class="badge">Strong for finding things</div>
+          <div class="badge">Strong for clarity</div>
+          <div class="badge">Medium optimization value</div>
+        </div>
+        <div class="tree">D:\
+  Books\
+  Comics\
+  Documents\
+  Games\
+    PC\
+    PSP\
+    NDS\
+  Music\
+  Pictures\
+  Video\
+    Concerts\
+    TV\
+    Rips\
+  Downloads\
+  Tools\</div>
+        <div class="pros-cons">
+          <div class="list-box good">
+            <h4>Pros</h4>
+            <ul>
+              <li>Easiest model for manual browsing and long-term readability.</li>
+              <li>Best for fixing confusion caused by folders like `pic`, `download`, and `Music.Spotify`.</li>
+              <li>Simple naming standards improve maintenance.</li>
+              <li>Good fit for shared human understanding.</li>
+            </ul>
+          </div>
+          <div class="list-box bad">
+            <h4>Cons</h4>
+            <ul>
+              <li>Does not solve active vs archive vs temp by itself.</li>
+              <li>Downloads and app output can still become messy inside category folders.</li>
+              <li>Older content can stay mixed with current content unless extra rules are added.</li>
+              <li>Less explicit about storage optimization priorities.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Recommended optimization option</h2>
+      <div class="recommend-grid">
+        <div class="recommend-callout">
+          <div class="eyebrow">Recommendation</div>
+          <h3>Use a hybrid: discoverability first, usage second, date third</h3>
+          <p>For this drive, the best result is not a pure single model. Start with clear human categories at the top level, split active from archived content inside those categories, and only then apply chronological grouping where it adds value.</p>
+          <div class="tree">D:\
+  Active\
+    Dev\
+    Music\
+    Video\
+  Inbox\
+    Downloads\
+    To Sort\
+    Review For Delete\
+  Library\
+    Books\
+    Comics\
+    Pictures\
+    Music\
+    Video\
+      Concerts\
+      TV\
+      Rips\
+  Archive\
+    Older Media\
+    Older Documents\
+  ColdStorage\
+    Games\
+      PC\
+      PSP\
+      NDS\
+      Retro\
+  SystemApps\
+    StreamFab\
+    StreamGaGa\
+    VideoByte\
+    Tools\</div>
+        </div>
+        <div class="list-box">
+          <h4>Why this is the best fit</h4>
+          <ul>
+            <li>`Video Archive`, `Music.Spotify`, and `download` are currently mixing purpose and lifecycle.</li>
+            <li>Your main pain is not just age. It is mixed content, duplicate media, and low findability.</li>
+            <li>Game folders are ideal cold-storage candidates.</li>
+            <li>Downloads should become a short-term inbox, not a permanent library.</li>
+            <li>App-generated folders should be isolated from kept content.</li>
+          </ul>
+          <h4 style="margin-top:16px;">First migration targets</h4>
+          <ul>
+            <li>Split `Music.Spotify` into music, video, and overflow downloads.</li>
+            <li>Convert `download` into `Inbox\Downloads` only.</li>
+            <li>Move `PSP`, `NDS`, and older `Games` under `ColdStorage\Games`.</li>
+            <li>Break `Video Archive` into `Concerts`, `TV`, `Rips`, and `Archive`.</li>
+            <li>Move `StreamFab`, `StreamGaGa`, `VideoByte`, and `Tool` under `SystemApps`.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <p class="footer">Prepared for the current D drive layout scanned on 2026-03-08. Recommendation is optimized for clarity, future cleanup, and storage management rather than preserving the current root structure.</p>
+  </main>
+</body>
+</html>

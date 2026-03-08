@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D Drive Post-Migration Summary</title>
+  <style>
+    :root {
+      --bg: #f5efe7;
+      --panel: rgba(255, 250, 242, 0.94);
+      --ink: #1d1b18;
+      --muted: #665f55;
+      --line: #d9cebf;
+      --accent: #a44c2f;
+      --accent2: #2f6b46;
+      --shadow: 0 20px 54px rgba(66, 47, 29, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top left, rgba(164,76,47,0.12), transparent 24%),
+        radial-gradient(circle at top right, rgba(47,107,70,0.12), transparent 24%),
+        linear-gradient(180deg, #faf5ee 0%, var(--bg) 100%);
+    }
+    .wrap {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 40px;
+    }
+    .hero, .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    .eyebrow, .label {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 4rem);
+      line-height: 0.95;
+      margin: 10px 0 14px;
+      letter-spacing: -0.04em;
+    }
+    .grid, .cards {
+      display: grid;
+      gap: 16px;
+    }
+    .grid {
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      margin-top: 20px;
+    }
+    .stat, .card {
+      padding: 16px;
+      background: rgba(255,255,255,0.56);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.8rem;
+      margin-top: 6px;
+    }
+    .cards {
+      grid-template-columns: 1fr 1fr;
+    }
+    .tree {
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: #201b18;
+      color: #fff7ef;
+      font-family: "Cascadia Code", Consolas, monospace;
+      font-size: 0.9rem;
+      white-space: pre;
+      overflow-x: auto;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      line-height: 1.55;
+    }
+    .ok { color: var(--accent2); }
+    .warn { color: var(--accent); }
+    @media (max-width: 820px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Post-Migration</div>
+      <h1>D:\ now follows the two-layer model</h1>
+      <p>The main content migration is complete. User content has been consolidated under <code>Active</code> and <code>Archive</code>, and the D drive root is now effectively cleaned down to those two content roots plus a few legacy root files and system-managed items.</p>
+      <div class="grid">
+        <div class="stat">
+          <div class="label">Archive layer</div>
+          <strong>598.97 GB</strong>
+        </div>
+        <div class="stat">
+          <div class="label">Active layer</div>
+          <strong>171.89 GB</strong>
+        </div>
+        <div class="stat">
+          <div class="label">Archive files</div>
+          <strong>50,939</strong>
+        </div>
+        <div class="stat">
+          <div class="label">Active files</div>
+          <strong>215,581</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Current top-level structure</h2>
+      <div class="tree">D:\
+  Active\
+  Archive\
+  [system-managed folders]
+  [legacy root files pending cleanup]</div>
+    </section>
+
+    <section class="panel cards">
+      <div class="card">
+        <h3 class="ok">Completed</h3>
+        <ul>
+          <li>Books and comics moved into archive reading.</li>
+          <li>Game collections moved into archive game storage.</li>
+          <li>Daily-use content moved into active work/media/apps areas.</li>
+          <li>Music.Spotify was split conservatively into archive library plus active review/download spillover.</li>
+          <li>Video Archive downloads were extracted to active review space, and the remaining library was archived.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="warn">Still intentional</h3>
+        <ul>
+          <li>System-managed folders remain at the root and were not touched.</li>
+          <li>Some old standalone root files still remain and can be moved into an archive holding folder.</li>
+          <li>The new overview report should now be used as the baseline for future cleanup and QA indexing.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Recommended next work</h2>
+      <ul>
+        <li>Archive the remaining non-system root files into a dedicated holding folder.</li>
+        <li>Use the refreshed report as the new baseline.</li>
+        <li>Start the indexing/catalog service so <code>D:\</code> becomes a live searchable content library.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
